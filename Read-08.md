@@ -1,4 +1,4 @@
-# Computer Network | AAA (Authentication, Authorization and Accounting)
+# NAC (Network Access Control) | AAA (Authentication, Authorization and Accounting)
 
 In order to other people not getting remote access to to a router or a device, a framework called AAA is used to provide that extra level of security.
 
