@@ -31,10 +31,21 @@ Some VPC providers offer additional customization with **NAT** that matches priv
 * Better security (It takes away the physical part, one less to hack. And related to updates and maintenance)
 
 
+# Questions
+
+### How can one host within a VPC any services that need to be public?
+
+It can be done with an Internet Gateway configured to the instance. This allows the instances to communicate with the public internet. Once you do this, you associate a IP public address with an instance in the VPC to make it accessible publicly.
 
 
+### What are examples of services that would live in the publicly-accessible part of the VPC? The privately-accessible part?
+In the publicly-accessible part the examples could be the game servers that need to be in contact with external players.
+And in the privately-accessible a good example is a company Database server that has no need to be externally accessible and only the internal employees have access.
 
 
+### What are the trade-offs of using a VPC vs traditional infrastructure?
+
+The advantage of using a VPC over a public cloud or an on-premises private cloud is better performance, cloud-hosted websites and applications typically perform better than those hosted on local on-premises servers. Better security, the public cloud providers that offer VPCs often have more resources for updating and maintaining the infrastructure, especially for small and mid-market businesses. But VPC generally costs more to operate than standard cloud hosting.
 
 
 
