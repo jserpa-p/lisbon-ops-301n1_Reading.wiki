@@ -1,1 +1,0 @@
-This is where I keep track of my observations and questions from the reading assignments throughout my cybersecurity course.
