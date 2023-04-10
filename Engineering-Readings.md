@@ -42,4 +42,13 @@ This theory suggests that we can apply these same principles to real-life learni
 Overall, the Super Mario Effect encourages us to approach challenges with a playful, curious mindset, and to be open to the lessons and growth opportunities that come with each attempt.
 
 
+# Questions
 
+### What's the one thing I bring to this career (and potential employer) that nobody else can?
+
+Acceptance. The ability to accept difference is not something that you are born with but taught. That's what I learned and that's what I have to offer. It opens many doors to find different solutions.
+
+
+### What are 3 things I'll start doing to "un-stick" myself whenever I get stuck on tough piece of code, logic, or feature?
+
+I will use the lesson taught by Tim Ferries. Understand the problem, plan what I should solve, divide the problem into sub-problems, resolve each one of the sub-problems and finally put all together to solve the original problem. 
